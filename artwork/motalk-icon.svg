@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1254 1254">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0D6FA"/>
+      <stop offset="0.52" stop-color="#A99CFA"/>
+      <stop offset="1" stop-color="#9BCBFA"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="1254" height="1254" rx="275"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="1254" height="1254" fill="url(#bg)"/>
+    <path d="M 694 320
+      C 488 296 337 437 335 603
+      C 333 773 469 905 650 909
+      C 784 912 897 832 943 724
+      C 948 711 939 707 927 713
+      C 841 756 751 748 676 715
+      C 581 673 534 585 536 494
+      C 538 404 594 347 691 327
+      C 703 324 704 319 694 320 Z" fill="#FFFFFF"/>
+    <path d="M 933 374 C 941 416 954 429 997 439 C 954 449 941 462 933 505 C 925 462 912 449 869 439 C 912 429 925 416 933 374 Z" fill="#FFFFFF"/>
+    <path d="M 262 768 C 269 804 279 814 313 822 C 279 830 269 840 262 876 C 255 840 245 830 211 822 C 245 814 255 804 262 768 Z" fill="#FFFFFF"/>
+    <circle cx="306" cy="350" r="13" fill="#FFFFFF"/>
+    <circle cx="1039" cy="673" r="13" fill="#FFFFFF"/>
+  </g>
+</svg>
