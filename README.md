@@ -2,7 +2,7 @@
   <img src="motalk.png" alt="motalk" width="120">
 </p>
 
-<h1 align="center">LiquidFrame</h1>
+<h1 align="center">motalk</h1>
 
 ~~名字怎么想的就别问了~~
 
