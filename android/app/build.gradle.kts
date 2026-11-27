@@ -41,7 +41,10 @@ android {
 }
 
 dependencies {
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    // compose-bom 2026.06.01 -> Compose 1.11.4 / material3 1.4.0
+    // (minCompileSdk 34~35, minAGP 8.1.1~8.6.0)，与本项目 compileSdk 36 + AGP 8.13.2 兼容。
+    // 注意：2026.08.00 起 Compose 1.12 要求 compileSdk 37 + AGP 9.1.0，升级前须先升级工具链。
+    val composeBom = platform("androidx.compose:compose-bom:2026.06.01")
     implementation(composeBom)
     androidTestImplementation(composeBom)
 
@@ -54,11 +57,14 @@ dependencies {
     implementation("androidx.compose.animation:animation")
     implementation("androidx.compose.material3:material3")
 
-    implementation("io.ktor:ktor-client-core:3.6.2")
-    implementation("io.ktor:ktor-client-okhttp:3.6.2")
-    implementation("io.ktor:ktor-client-content-negotiation:3.6.2")
-    implementation("io.ktor:ktor-serialization-kotlinx-json:3.6.2")
-    implementation("io.ktor:ktor-client-websockets:3.6.2")
+    // ktor 3.5.3 配套 okhttp 5.3.2（minCompileSdk 1，无限制）。
+    // 注意：3.6.0+ 会拉入 okhttp 5.5.x，该版本要求 compileSdk 37，在 compileSdk 36 下会
+    // 直接在 :app:checkDebugAarMetadata 失败。
+    implementation("io.ktor:ktor-client-core:3.5.3")
+    implementation("io.ktor:ktor-client-okhttp:3.5.3")
+    implementation("io.ktor:ktor-client-content-negotiation:3.5.3")
+    implementation("io.ktor:ktor-serialization-kotlinx-json:3.5.3")
+    implementation("io.ktor:ktor-client-websockets:3.5.3")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
 
